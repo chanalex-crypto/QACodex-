@@ -13,7 +13,7 @@ Browser → React workspace → FastAPI → generation service → OpenAI-compat
 
 ## Storage design
 
-SQLite generations(id TEXT PRIMARY KEY, created TEXT NOT NULL, payload TEXT NOT NULL). UUID4 IDs, UTC ISO timestamps indexed descending, validated JSON snapshots containing inputs, source, cases and scaffold. Insert once after successful generation. Each request opens a short connection. Never hold a transaction during model inference. Use a persistent local volume with one service instance.
+SQLite generations(id TEXT PRIMARY KEY, created TEXT NOT NULL, payload TEXT NOT NULL, owner TEXT NOT NULL DEFAULT ''). Startup adds owner to older tables. The empty owner preserves shared workspace access to legacy records. Public demo queries filter on a random browser session token, with an index on owner and descending creation time. UUID4 IDs, UTC ISO timestamps indexed descending, validated JSON snapshots containing inputs, source, cases and scaffold. Insert once after successful generation. Each request opens a short connection. Never hold a transaction during model inference. Use a persistent local volume with one service instance.
 
 ## HTTP design
 

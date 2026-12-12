@@ -1,5 +1,10 @@
-<<<<<<< HEAD
-# AI Test Case Generator & Playwright Scaffold
+# QACodex | AI Test Case Generator & Playwright Scaffold
+
+[Live demo](https://qacodex.onrender.com/) · [Codex evidence pack](docs/codex-evidence-pack.md) · [Verified CI run](https://github.com/chanalex-crypto/QACodex-/actions/runs/48989692511)
+
+QA engineers often copy the same acceptance criteria into a test plan, a regression checklist and an automation file. QACodex gives each case a stable number within the plan so reviewers can trace it across exports and Playwright placeholders.
+
+**Try it** — Select **Try example**, then **Generate test cases**. The three login requirements produce 15 cases. Filter by Smoke to see three, then open Playwright to inspect the full scaffold. The public demo uses local templates. AI generation requires a privately configured provider.
 
 [Deploy the free demo to Render](https://render.com/deploy?repo=https://github.com/chanalex-crypto/QACodex-)
 
@@ -54,7 +59,3 @@ Use DATABASE_PATH to change the default cases.db file. STATIC_DIR enables static
 ## Guides
 
 [Architecture and roadmap](docs/architecture.md) · [Decisions](docs/design-decisions.md) · [HTTP contracts](docs/api-documentation.md) · [User guide](docs/user-guide.md) · [Challenge evidence](docs/codex-evidence-pack.md) · [Contributor roles](AGENTS.md)
-=======
-# QACodex-
-QACodex helps QA teams accelerate testing by generating functional, negative, edge-case scenarios and Playwright automation scripts directly from requirements. Generate functional, negative, and edge-case test scenarios plus Playwright automation scripts from user stories using AI.
->>>>>>> b2077a9102667e125ccd7ab57ab15cdfa4be0568

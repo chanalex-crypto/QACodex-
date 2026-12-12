@@ -1,6 +1,6 @@
 # HTTP contracts
 
-Same origin. JSON requests and responses except attachment downloads. Interactive schema at [/docs](http://127.0.0.1:8000/docs). All records belong to the same workspace.
+Same origin. JSON requests and responses except attachment downloads. Interactive schema at [/docs](http://127.0.0.1:8000/docs). Default mode shares a workspace. With PUBLIC_DEMO=1, preserve the HTTPS session cookie across requests. History is scoped to that browser session. Other sessions receive 404 for detail and export requests.
 
 |Method and path|Success|
 |---|---|

@@ -1,6 +1,6 @@
-# Casecraft contributor guide
+# QACodex contributor guide
 
-Casecraft turns user stories and acceptance criteria into test cases, saved history, downloadable reports and a Playwright scaffold. These eight roles describe the work involved in a change. One contributor can cover several roles. Use the sections relevant to the change and carry their findings into the pull request.
+QACodex turns user stories and acceptance criteria into test cases, saved history, downloadable reports and a Playwright scaffold. These eight roles describe the work involved in a change. One contributor can cover several roles. Use the sections relevant to the change and carry their findings into the pull request.
 
 ## Working agreements
 
@@ -130,7 +130,7 @@ Revisit the acceptance checks whenever implementation reveals a contract conflic
 
 ## Playwright Automation Agent
 
-**Purpose** — Maintain repeatable browser tests for Casecraft and verify the scaffold users download.
+**Purpose** — Maintain repeatable browser tests for QACodex and verify the scaffold users download.
 
 **Responsibilities**
 
