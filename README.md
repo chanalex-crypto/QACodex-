@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Test Case Generator & Playwright Scaffold
 
 Casecraft is a React and FastAPI workspace for QA engineers, SDETs and test leads. Generate test plans, inspect suite assignments, export review files and start Playwright automation from saved requirements.
@@ -49,3 +50,7 @@ Use DATABASE_PATH to change the default cases.db file. STATIC_DIR enables static
 ## Guides
 
 [Architecture and roadmap](docs/architecture.md) · [Decisions](docs/design-decisions.md) · [HTTP contracts](docs/api-documentation.md) · [User guide](docs/user-guide.md) · [Challenge evidence](docs/codex-evidence-pack.md) · [Contributor roles](AGENTS.md)
+=======
+# QACodex-
+QACodex helps QA teams accelerate testing by generating functional, negative, edge-case scenarios and Playwright automation scripts directly from requirements. Generate functional, negative, and edge-case test scenarios plus Playwright automation scripts from user stories using AI.
+>>>>>>> b2077a9102667e125ccd7ab57ab15cdfa4be0568
