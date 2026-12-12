@@ -97,3 +97,19 @@ def test_storage_failure(tmp_path):
         TestClient(create_app(tmp_path / "db", broken)).post(url, json=data).status_code
         == 503
     )
+
+
+def test_public_demo(tmp_path, monkeypatch):
+    monkeypatch.setenv("PUBLIC_DEMO", "1")
+    monkeypatch.setenv("OPENAI_API_KEY", "unused")
+    app = create_app(tmp_path / "demo.db")
+    first = TestClient(app, base_url="https://testserver")
+    other = TestClient(app, base_url="https://testserver")
+    saved = first.post(url, json=data).json()
+    assert saved["source"] == "Local templates"
+    path = url + "/" + saved["id"]
+    assert first.get(path).status_code == 200
+    assert len(first.get(url).json()) == 1
+    assert other.get(url).json() == []
+    assert other.get(path).status_code == 404
+    assert other.get(path + "/export/csv").status_code == 404
