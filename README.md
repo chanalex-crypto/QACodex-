@@ -5,11 +5,11 @@
 
 The Render blueprint sets PUBLIC_DEMO=1. This forces local templates and scopes history to a secure HTTPS browser session cookie. Use synthetic data only. Free hosting loses SQLite history on restart, redeployment or sleep. Keep the default local configuration private. The shared workspace guidance below applies when demo mode is off.
 
-Casecraft is a React and FastAPI workspace for QA engineers, SDETs and test leads. Generate test plans, inspect suite assignments, export review files and start Playwright automation from saved requirements.
+QACodex is a React and FastAPI workspace for QA engineers, SDETs and test leads. Generate test plans, inspect suite assignments, export review files and start Playwright automation from saved requirements.
 
 ## Quick start
 
-With Docker Compose, run `docker compose up --build -d` and open [Casecraft](http://127.0.0.1:8000). Use `docker compose down` to stop. The history volume persists. To enable AI, copy .env.example to .env, supply a server-side key and model, and recreate the service. The default uses deterministic local templates.
+With Docker Compose, run `docker compose up --build -d` and open [QACodex](http://127.0.0.1:8000). Use `docker compose down` to stop. The history volume persists. To enable AI, copy .env.example to .env, supply a server-side key and model, and recreate the service. The default uses deterministic local templates.
 
 ### Local development
 

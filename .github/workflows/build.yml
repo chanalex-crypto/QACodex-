@@ -12,7 +12,7 @@ jobs:
       - run: docker compose up --build --wait --wait-timeout 120
       - run: |
           curl -fsS http://localhost:8000/api/health
-          curl -fsS http://localhost:8000/ | grep Casecraft
+          curl -fsS http://localhost:8000/ | grep QACodex
           curl -fsS -H 'Content-Type: application/json' -d '{"story":"Sign in","criteria":"Verify credentials"}' http://localhost:8000/api/generations | grep 'TC-001'
       - if: always()
         run: docker compose down

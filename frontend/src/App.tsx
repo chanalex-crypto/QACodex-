@@ -174,7 +174,7 @@ export default function App() {
           <span className="logo">
             <Layers />
           </span>
-          Casecraft
+          QACodex
           <button
             className="ml-auto outlineBtn"
             disabled={busy}

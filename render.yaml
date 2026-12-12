@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: casecraft-qa
+    name: qacodex
     runtime: docker
     plan: free
     healthCheckPath: /api/health
